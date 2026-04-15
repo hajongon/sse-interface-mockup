@@ -1,0 +1,42 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / React / Vite
+node_modules/
+dist/
+.npm/
+coverage/
+*.tsbuildinfo
+
+# Java / Spring / Gradle
+.gradle/
+build/
+out/
+target/
+
+# Env / local config
+.env
+.env.*
+!.env.example
+!.env.sample
